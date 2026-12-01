@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "slug": "blockchainiq-market-brief",
+  "provider": "George Agbe",
+  "providerUrl": "https://github.com/georgeonweb3/bankr-blockchainiq-skills",
+  "logo": "logo.svg",
+  "demo": {
+    "title": "demo.sh",
+    "language": "bash",
+    "code": "# Buy the Blockchain IQ market brief for $0.01 over x402 and relay BTC/ETH/SOL/XRP prices, moves, events, and flags with the settlement receipt.\nnode scripts/market-brief.mjs"
+  },
+  "setup": [
+    "Fund a dedicated wallet with a small USDC balance on Base (brief $0.01, event-risk $0.05 per call).",
+    "Set X402_PRIVATE_KEY or X402_KEYSTORE_PATH (JSON {\"privateKey\":\"0x...\"}, chmod 600). Never commit the key.",
+    "Run the demo command; relay the JSON verdict/summary and settlement tx hash verbatim."
+  ],
+  "install": {
+    "type": "external",
+    "provider": "George Agbe",
+    "command": "install the blockchainiq-market-brief skill from https://github.com/georgeonweb3/bankr-blockchainiq-skills/tree/main/skills/blockchainiq-market-brief",
+    "reference": "https://github.com/georgeonweb3/bankr-blockchainiq-skills/tree/main/skills/blockchainiq-market-brief"
+  }
+}

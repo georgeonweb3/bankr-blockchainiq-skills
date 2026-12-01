@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "slug": "blockchainiq-event-risk",
+  "provider": "George Agbe",
+  "providerUrl": "https://github.com/georgeonweb3/bankr-blockchainiq-skills",
+  "logo": "logo.svg",
+  "demo": {
+    "title": "demo.sh",
+    "language": "bash",
+    "code": "# Buy the Blockchain IQ event-risk calendar for $0.05 over x402 and relay dated importance-3 events (CPI, FOMC, auctions, unlocks) with blackout windows.\nnode scripts/event-risk.mjs --days 7"
+  },
+  "setup": [
+    "Fund a dedicated wallet with a small USDC balance on Base (brief $0.01, event-risk $0.05 per call).",
+    "Set X402_PRIVATE_KEY or X402_KEYSTORE_PATH (JSON {\"privateKey\":\"0x...\"}, chmod 600). Never commit the key.",
+    "Run the demo command; relay the JSON verdict/summary and settlement tx hash verbatim."
+  ],
+  "install": {
+    "type": "external",
+    "provider": "George Agbe",
+    "command": "install the blockchainiq-event-risk skill from https://github.com/georgeonweb3/bankr-blockchainiq-skills/tree/main/skills/blockchainiq-event-risk",
+    "reference": "https://github.com/georgeonweb3/bankr-blockchainiq-skills/tree/main/skills/blockchainiq-event-risk"
+  }
+}
